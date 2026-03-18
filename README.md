@@ -1,8 +1,20 @@
-# DevRel Copilot 🚀
+# DevRel Copilot
 
 DevRel Copilot is an AI-powered command center designed specifically for Developer Relations professionals. It streamlines the creation of content strategies, event plans, and technical demo concepts using the power of Google's Gemini 3.1 Pro model.
 
-## ✨ Features
+### Screenshots
+
+<img width="1840" height="1213" alt="Screenshot at Mar 18 22-45-38" src="https://github.com/user-attachments/assets/11231aa0-77d8-4e8c-8d41-a1c393099406" />
+<img width="1840" height="1210" alt="Screenshot at Mar 18 22-45-45" src="https://github.com/user-attachments/assets/1e22790b-60d7-4788-b567-f1fe42086861" />
+<img width="1842" height="1265" alt="Screenshot at Mar 18 22-45-54" src="https://github.com/user-attachments/assets/13d9c072-1a2e-440e-9e9e-2b08c10bc9c8" />
+<img width="1833" height="1210" alt="Screenshot at Mar 18 22-46-54" src="https://github.com/user-attachments/assets/2b90f710-c99f-43e8-8d1a-21f3aaf406fb" />
+<img width="1830" height="1211" alt="Screenshot at Mar 18 22-47-03" src="https://github.com/user-attachments/assets/bc7eec49-ad23-492f-b428-e2b011adcf14" />
+<img width="1840" height="1206" alt="Screenshot at Mar 18 22-47-15" src="https://github.com/user-attachments/assets/0fbe981e-750d-41f5-be36-337921572a8a" />
+<img width="1828" height="1214" alt="Screenshot at Mar 18 22-48-23" src="https://github.com/user-attachments/assets/074b3812-7d63-4cab-b824-61cd2dfe525f" />
+<img width="1831" height="1212" alt="Screenshot at Mar 18 22-48-31" src="https://github.com/user-attachments/assets/31434188-9cbb-4669-95dd-4c3c8bbef66e" />
+<img width="1840" height="1208" alt="Screenshot at Mar 18 22-48-42" src="https://github.com/user-attachments/assets/6af466e8-4b62-4d8b-abfc-9406b89f4151" />
+
+## Features
 
 - **Content Engine**: Generate comprehensive content plans, Twitter threads, LinkedIn posts, blog outlines, and YouTube scripts.
 - **Event Planner**: Strategize your next developer event with detailed ideas, talk outlines, and engagement plans (before, during, and after).
@@ -11,7 +23,7 @@ DevRel Copilot is an AI-powered command center designed specifically for Develop
 - **Custom API Keys**: Use your own API keys for any provider, with a fallback to the system Gemini key.
 - **Smart Regeneration**: Regenerate specific sections of any strategy without losing the rest of your progress.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: [React 19](https://react.dev/) with [Vite](https://vitejs.dev/)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
@@ -20,7 +32,7 @@ DevRel Copilot is an AI-powered command center designed specifically for Develop
 - **AI Model**: Support for Google Gemini, OpenAI, OpenRouter, and Ollama.
 - **Components**: Custom ShadCN-inspired UI components
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 graph TD
@@ -38,7 +50,7 @@ The application follows a clean, modular architecture:
 - **`src/components/`**: Modular UI components for sidebar, input forms, and dynamic output displays.
 - **`src/App.tsx`**: Central state management for inputs, results, and UI transitions.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -68,7 +80,7 @@ The application follows a clean, modular architecture:
    npm run dev
    ```
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! To contribute:
 
@@ -78,7 +90,7 @@ We welcome contributions! To contribute:
 4. **Push** to the branch: `git push origin feature/amazing-feature`.
 5. **Open a Pull Request**.
 
-### 💡 Ideas for New Features
+### Ideas for New Features
 
 - **Multi-model support**: Allow users to choose between different Gemini models (Flash vs. Pro).
 - **History/Persistence**: Save generated strategies to local storage or a database.
